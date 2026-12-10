@@ -15,5 +15,8 @@ end
 
 gem "stringex", "~> 2.8", require: false
 
+# Liquid 4 requires bigdecimal, which is no longer a default gem in Ruby 3.4+.
+gem "bigdecimal"
+
 # Had to add due to bug with Ruby 3 and Jekyll: https://github.com/jekyll/jekyll/issues/8523
 gem "webrick", "~> 1.9"
